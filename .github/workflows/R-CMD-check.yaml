@@ -150,6 +150,10 @@ jobs:
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
       _R_CHECK_CRAN_INCOMING_: true
       _R_CHECK_CRAN_INCOMING_REMOTE_: true
+      # Development versions (x.y.z.9000) always trigger the "Version contains
+      # large components" NOTE, which would fail this job on every push. Release
+      # versions never do, so the skip hides nothing at submission time.
+      _R_CHECK_CRAN_INCOMING_SKIP_LARGE_VERSION_: true
 
     steps:
       - uses: actions/checkout@v4

@@ -1,5 +1,6 @@
 # nlrx (development version)
 
+* Typo fixes in the documentation and vignettes (@jeis4wpi, #113).
 
 # nlrx 0.5.0
 
