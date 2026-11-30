@@ -52,7 +52,7 @@ Turtles move over the lattice and generate heat on cells they move over. The acc
 In order to transfer the spatial information from NetLogo to R, we measure the who number and coordinates of all turtles (metrics.turtles) and coordinates, patch color and amount of heat of all patches (metrics.patches).
 
 After converting the spatial data to tibble format (`unnest_simoutput()`), we split the spatial data into a turtles tibble and a patches tibble using the agent column of the returned tibble from `unnest_simoutput()`.
-The plot consist of a geom_tile layer, which displays the amount of heat in each cell and a geom_point layer that displays the movement of the turtles. In order to render animated gifs with gganimate it is very important to set the group property of the turtles layer correctly (group=who).
+The plot consists of a geom_tile layer, which displays the amount of heat in each cell and a geom_point layer that displays the movement of the turtles. In order to render animated gifs with gganimate it is very important to set the group property of the turtles layer correctly (group=who).
 
 ```{r  eval = FALSE}
 ## Step1: Create a nl object:
